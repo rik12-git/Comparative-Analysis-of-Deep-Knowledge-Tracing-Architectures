@@ -1,0 +1,9 @@
+Model,Dataset,Insertion Pass Rate(%),Deletion Pass Rate(%),Flip Pass Rate(%),N Users
+DKT,assist2009,74.3,71.6,76.3,200
+DKVMN,assist2009,80.0,76.4,83.8,200
+SAKT,assist2009,57.4,57.2,87.8,200
+DKT+,assist2009,75.0,74.3,78.3,200
+ATDKT,assist2009,72.8,69.3,77.8,200
+QDKT,assist2009,50.7,50.2,51.4,200
+KQN,assist2009,83.8,82.5,88.2,200
+DEEP_IRT,assist2009,78.9,77.1,85.0,200

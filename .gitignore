@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Wandb
+wandb/
+*.wandb
+
+# Datasets (large files exceeding GitHub limits)
+data/raw/*.csv
+data/assist2009/*.csv
+data/assist2009/*.pkl
+legacy/**/datasets/
+*.csv.gz
+*.csv.zip
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/

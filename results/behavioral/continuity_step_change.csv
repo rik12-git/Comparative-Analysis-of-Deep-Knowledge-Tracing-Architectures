@@ -1,0 +1,8 @@
+Model,Dataset,Avg Step Change(%),Max Step Change(%)
+DKT,assist2009,1.05,4.03
+DKVMN,assist2009,0.68,8.79
+SAKT,assist2009,1.94,16.36
+DKT+,assist2009,0.91,3.77
+ATDKT,assist2009,2.39,9.2
+KQN,assist2009,12.9,49.9
+DEEP_IRT,assist2009,0.61,8.07

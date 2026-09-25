@@ -1,0 +1,8 @@
+Model,Dataset,Total Diff(%),Total Range(%)
+DKT,assist2009,6.33,12.06
+DKVMN,assist2009,31.05,33.0
+SAKT,assist2009,17.0,31.72
+DKT+,assist2009,7.14,13.45
+ATDKT,assist2009,6.28,16.05
+KQN,assist2009,21.12,68.1
+DEEP_IRT,assist2009,28.86,29.76
